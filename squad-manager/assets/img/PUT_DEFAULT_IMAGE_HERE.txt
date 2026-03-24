@@ -1,0 +1,1 @@
+Add a fallback image named default-player.png in this folder.

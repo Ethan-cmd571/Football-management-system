@@ -1,15 +1,5 @@
-<?php echo "<!-- FOOTER LOADED -->"; ?>
-
-<?php
-require_once __DIR__ . '/config.php';
-$base = defined('APP_BASE') ? APP_BASE : '/squad-manager';
-?>
 </main>
-
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-<!-- Cache-bust app.js so changes always load -->
-<script src="<?= $base ?>/assets/js/app.js?v=<?= time() ?>"></script>
-
+<script src="<?= APP_BASE ?>/assets/js/app.js?v=1"></script>
 </body>
 </html>
